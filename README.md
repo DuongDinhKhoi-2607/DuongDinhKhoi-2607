@@ -1,10 +1,6 @@
 <h1 align="center">Hi, I'm Khôi 👋</h1>
 
 <p align="center">
-  <img src="./assets/banner.svg" alt="Dương Đình Khôi - Backend Developer" width="100%" />
-</p>
-
-<p align="center">
   <a href="#-tech-stack"><img src="https://img.shields.io/badge/Tech%20stack-1b1b3a?style=for-the-badge&logo=codeforces&logoColor=a78bfa" /></a>
   <a href="#-projects"><img src="https://img.shields.io/badge/Projects-1b1b3a?style=for-the-badge&logo=github&logoColor=f472b6" /></a>
   <a href="#-activity"><img src="https://img.shields.io/badge/Activity-1b1b3a?style=for-the-badge&logo=graphql&logoColor=fb923c" /></a>
