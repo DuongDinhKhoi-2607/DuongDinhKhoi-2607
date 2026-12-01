@@ -17,8 +17,8 @@ Right now I'm going deeper into **ASP.NET Core, EF Core, and layered architectur
 
 | Focus | Tools |
 |---|---|
-| Backend & APIs | C# · ASP.NET Core · RESTful API · Java |
-| Data & cloud | SQL Server · PostgreSQL · Supabase · Render · Vercel |
+| Backend & APIs | C# · ASP.NET Core · RESTful API |
+| Data & cloud | SQL Server · PostgreSQL |
 | Frontend | React · JavaScript · Axios · Figma |
 | Services | PayOS · VNPay · SendGrid · Cloudinary |
 | Tools | Git · GitHub · GitLab · Swagger |
@@ -44,12 +44,6 @@ Right now I'm going deeper into **ASP.NET Core, EF Core, and layered architectur
 
 ## 📊 Activity
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DuongDinhKhoi-2607/DuongDinhKhoi-2607/output/github-snake-dark.svg" />
-    <img alt="snake animation" src="https://raw.githubusercontent.com/DuongDinhKhoi-2607/DuongDinhKhoi-2607/output/github-snake.svg" />
-  </picture>
-</p>
 
 <p align="center">
   <img height="150" src="https://github-readme-streak-stats.herokuapp.com/?user=DuongDinhKhoi-2607&theme=tokyonight&hide_border=true" />
