@@ -50,10 +50,5 @@ I'm a Software Engineering student at **FPT University HCM** who enjoys the part
 
 ---
 
-## 🤝 Get in touch
-
-<p align="center">
-  <a href="mailto:khoiddse182046@fpt.edu.vn"><img src="https://img.shields.io/badge/Email-khoiddse182046@fpt.edu.vn-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
-<p align="center"><i>Let's learn and build together. 🚀</i></p>
+🤝 Get in touch
+<p align="center"> <a href="mailto:khoiddse182046@fpt.edu.vn"><img src="https://img.shields.io/badge/Email-khoiddse182046@fpt.edu.vn-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> <a href="tel:0339794419"><img src="https://img.shields.io/badge/Phone-0339794419-2ea44f?style=for-the-badge" alt="Phone" /></a> <a href="https://www.facebook.com/duong.khoi.39142/"><img src="https://img.shields.io/badge/Facebook-Duong%20Khoi-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a> </p> <p align="center"><i>Let's learn and build together. 🚀</i></p>
